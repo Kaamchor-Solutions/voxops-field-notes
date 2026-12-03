@@ -1,9 +1,6 @@
 # VoxOps status
 
-> **DRAFT — owner to confirm.** This page was drafted from the project's own description.
-> Nothing here is final until the owner has reviewed it. Remove this notice once confirmed.
-
-Last updated: _owner to fill in_
+Last updated: 3 December 2026
 
 ## What is built
 
@@ -50,14 +47,30 @@ guarantees.
 Inventory, customers, invoices, accounting, multi-tenancy, and production operational
 guarantees.
 
-## In progress
-
-_Owner to fill in. Suggested shape:_
-
-- [ ] _Item — one line on what it is and who it helps_
-- [ ] _Item_
-- [ ] _Item_
-
 ## Recently shipped
 
-_Owner to fill in, or remove this section._
+**December 2026**
+
+- A "Continue chat" button, so a person can carry on a task conversation without hunting for the message.
+- Follow-ups from the team group, not only from private chats.
+- A clear close for a task shared by several people: everyone is told who closed it.
+- AI Reports store every item in a list, and "+N more" opens the rest.
+- On the per-vehicle report, the Done, Pending, and Total cards filter the vehicle's table.
+- A follow-up button when a driver's ticket has been turned into a task and sent.
+- Dashboard tabs you can click straight to.
+
+**November 2026**
+
+- A faster build and leaner runtime for the dashboard and worker, and lower media costs.
+- Model calls can go through Azure OpenAI as well as the OpenAI API.
+- Routing trusts a spoken name over a remembered guess, and operators can add name rules.
+- Task rows show when work was assigned.
+- "My work": a dashboard user linked to a person answers their own tasks from the web.
+- Every dashboard change that messages someone names the operator who made it.
+- Container images moved to GitHub's registry; model settings tuned for quality within budget.
+
+## What comes next
+
+Work is planned in short pull requests against what the people using it ask for. The notes in
+this repository are written as each piece lands, so the newest notes are the best guide to
+what is being worked on.
